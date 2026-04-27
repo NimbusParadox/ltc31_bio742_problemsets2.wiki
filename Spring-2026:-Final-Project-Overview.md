@@ -84,8 +84,36 @@ Differential expression analysis using negative binomial models.
 DESeq2 is used to model gene expression differences associated with sex, developmental timepoint, and their interaction.
 
 
+## Computing Needs
+
+All analyses are performed on a high‑performance computing cluster. Genome indexing and splice‑aware alignment require substantial memory and cannot be performed reliably on a personal laptop. Intermediate BAM files also require significant disk space. Multi‑threading is used to reduce runtime for alignment and quantification steps.
+
+## Workflow Organization & Reproducibility
+
+The workflow is implemented using modular batch scripts corresponding to each analysis step. A standardized directory structure separates raw data, intermediate files, and final results. Software environments are managed using Conda and Mamba to ensure reproducibility.
+
+Scripts, metadata templates, and example outputs will be version‑controlled and shared with the lab. Upon publication, the workflow will be made publicly available. Finally, a Quarto document will be open for reproducibility.
 
 
+## Branch Points
+
+* Determining whether rRNA contamination is severe enough to justify in silico filtering
+* Evaluating whether samples cluster by biological variables rather than technical artifacts in PCA analyses
+* Deciding whether interaction models are sufficiently supported to warrant downstream functional analyses
+
+## Visualizations
+Planned visualizations include the following examples:
+
+<img width="1400" height="865" alt="image" src="https://github.com/user-attachments/assets/534e944d-c3af-4230-81a9-2522cc4eb2d4" />
+* PCA plots for quality control and sample clustering
+
+<img width="2000" height="1833" alt="image" src="https://github.com/user-attachments/assets/8fe4ce21-fa3b-4bf2-86b6-01cfb2145ee8" />
+* Heatmaps of differentially expressed and highly variable genes
+
+<img width="1330" height="1338" alt="image" src="https://github.com/user-attachments/assets/3ad99956-4417-4018-b321-2da7ec76de9c" />
+* Volcano plots summarizing effect sizes and adjusted p‑values
+
+All figures will be generated using R.
 
 
 
