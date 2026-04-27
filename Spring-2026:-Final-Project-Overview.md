@@ -36,5 +36,56 @@ Specifically, I aim to:
 1. Quantify gene expression across developmental timepoints and sexes and perform differential expression analyses addressing sex effects, developmental effects, and sex‑specific developmental trajectories.
 
 
+## Data Sets
+
+### Data formats
+
+The raw data consist of paired‑end RNA‑seq reads stored in compressed FASTQ format. Intermediate data products include trimmed FASTQ files, coordinate‑sorted BAM files, and genome annotation files in GFF and GTF formats. Final outputs consist of gene‑level count matrices suitable for downstream statistical analysis.
+
+### Metadata
+
+Sample metadata include biological sex, developmental timepoint, tissue type, and replicate identifiers. Correct alignment between metadata and count matrices is essential for multi‑factor differential expression modeling, particularly for interaction terms.
+
+## Software
+
+All software described above will be executed using batch job submission on the Duke Computing Cluster (DCC). Analyses will be run under the SLURM workload manager, with jobs launched from the command line using Bash scripts. This approach will allow scalable processing of large RNA‑seq datasets, support multi‑threaded execution where appropriate, and ensure consistent resource allocation across samples.
+
+For software that depends on Python or has complex dependencies, isolated Conda environments will be used to manage installations and versions. Conda environments will be created and activated within SLURM job scripts so that analyses can be reproduced across computing sessions and cluster nodes. This strategy will prevent conflicts between system‑level software and user‑level packages and will facilitate long‑term maintenance of the workflow.
+
+All batch scripts will explicitly specify required resources such as memory, CPU cores, and runtime limits. This will ensure compatibility with the DCC scheduling system and will promote reproducible and efficient execution of the workflow.
+
+### fastp
+Read trimming and quality control for short‑read sequencing data.
+fastp is used to remove adapters, trim low‑quality bases, and filter short reads prior to alignment.
+
+### STAR
+Splice‑aware RNA‑seq aligner optimized for large eukaryotic genomes.
+STAR is used for genome indexing and alignment of cleaned reads to the Parides reference genome.
+
+
+### Barrnap
+HMM‑based rRNA gene predictor for eukaryotic genomes.
+Barrnap is used to identify nuclear and mitochondrial rRNA loci directly in the genome assembly.
+
+### AGAT
+Genome annotation toolkit.
+AGAT tools are used to merge rRNA annotations with existing structural gene annotations.
+
+### bedtools and samtools
+Tools for genomic interval manipulation and BAM file processing.
+These tools are used to remove reads overlapping rRNA loci and to index filtered BAM files.
+
+### featureCounts
+Gene‑level read quantification tool.
+featureCounts is used to generate gene expression count tables from rRNA‑filtered BAM files.
+
+### DESeq2
+Differential expression analysis using negative binomial models.
+DESeq2 is used to model gene expression differences associated with sex, developmental timepoint, and their interaction.
+
+
+
+
+
 
 
