@@ -117,5 +117,13 @@ Planned visualizations include the following examples:
 
 All figures will be generated using R.
 
+## Final Considerations
 
+This project represents an ongoing effort to design a computational framework for understanding the genetic basis of structural color formation in butterfly wings. By integrating transcriptomic data across developmental timepoints and sexes in a non‑model organism, this workflow will provide a foundation for identifying genes and pathways involved in the formation of complex wing scale nanostructures.
+
+Structural coloration has long been recognized as biologically important, yet for several decades most molecular studies of butterfly wing patterning have focused primarily on pigment‑based coloration. While pigment pathways are essential for butterfly survival and reproduction, they do not fully explain the diversity of structural colors observed across taxa. This project will help shift attention toward the genetic mechanisms underlying nanostructural development, an area that remains comparatively underexplored.
+
+The analytical challenges associated with this work are substantial, including incomplete genomic resources, ribosomal RNA contamination, and the need for multi‑factor statistical modeling. However, with careful data processing, quality control, and model design, this workflow will be capable of producing biologically meaningful results. In particular, it is expected to yield candidate genes that may play essential roles in the development of wing scale nanostructures.
+
+Although this project is not intended to deliver definitive functional validation, it will establish a reproducible and extensible framework for future analyses. The insights gained from this workflow will directly inform follow‑up experiments and comparative studies, contributing to a deeper understanding of how complex structural traits arise and evolve in butterfly wings.
 
