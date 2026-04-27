@@ -40,7 +40,7 @@ Specifically, I aim to:
 
 ### Data formats
 
-RNA‑seq libraries will be sequenced using Illumina paired‑end short‑read technology. The raw data consist of paired‑end RNA‑seq reads stored in compressed FASTQ format. Intermediate data products include trimmed FASTQ files, coordinate‑sorted BAM files, and genome annotation files in GFF and GTF formats. Final outputs consist of gene‑level count matrices suitable for downstream statistical analysis. **This data is being sequenced and annotated currently at Duke facilities).**
+RNA‑seq libraries will be sequenced using Illumina paired‑end short‑read technology. The raw data consist of paired‑end RNA‑seq reads stored in compressed FASTQ format. Intermediate data products include trimmed FASTQ files, coordinate‑sorted BAM files, and genome annotation files in GFF and GTF formats. Final outputs consist of gene‑level count matrices suitable for downstream statistical analysis. **These data is being sequenced and annotated currently at Duke facilities).**
 
 ### Metadata
 
