@@ -4,5 +4,13 @@
 
 ## Background & Challenge
 
-The development of butterfly wings involves tightly regulated gene expression programs that give rise to complex morphological and color differences, many of which are sexually dimorphic. In Parides butterflies, males and females differ in wing pigmentation and structure, but the molecular basis of these differences—particularly how they unfold across development—remains poorly understood. RNA‑seq provides a powerful approach to quantify gene expression changes across developmental timepoints and between sexes, allowing direct tests of hypotheses related to sexual dimorphism and developmental trajectories.
-However, studying gene expression in non‑model organisms presents several computational challenges. The Parides reference genome is incomplete and relies on a draft structural annotation, and the RNA‑seq data were generated using total RNA libraries, rather than poly‑A‑selected RNA. As a result, a substantial proportion of sequenced reads originate from ribosomal RNA (rRNA), which can inflate library sizes, obscure biological signal, and reduce statistical power if not properly handled.
+
+
+Structural coloration is a striking and biologically important trait in butterflies, arising from highly ordered nanoscale architectures within wing scales that selectively reflect specific wavelengths of light. Unlike pigment‑based coloration, structural colors are produced through precise cellular organization and optical interference, making them especially informative for studying how complex developmental processes are genetically encoded. In many butterflies, these traits play key roles in predator deterrence, mate recognition, and sexual signaling, yet their genetic basis remains incompletely understood.
+
+<img width="1098" height="779" alt="image" src="https://github.com/user-attachments/assets/a408a471-0cfb-48f2-8a07-3830d5abfe37" />
+
+The Neotropical butterfly genus Parides provides a powerful system for studying the evolution and development of structural coloration. Species within this genus exhibit pronounced sexual dimorphism, with males expressing elaborate structural colors that are absent or reduced in females. Importantly, different Parides clades show distinct nanostructural architectures that nevertheless converge on similar mimetic wing patterns, suggesting that similar ecological pressures have been met through diverse developmental solutions. Understanding how these complex nanostructures are produced during wing development requires identifying the genes and regulatory pathways that are differentially expressed across developmental stages and between sexes.
+
+Transcriptomic approaches offer a direct means to link gene expression dynamics with the formation of structurally colored scales. By sampling wing tissue at multiple developmental timepoints and comparing males and females, RNA‑seq can reveal candidate genes and pathways underlying the emergence of structural coloration. However, applying RNA‑seq in Parides introduces several non‑trivial computational challenges that must be addressed before biologically meaningful inference is possible.
+
