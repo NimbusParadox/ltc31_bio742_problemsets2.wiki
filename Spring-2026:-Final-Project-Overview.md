@@ -3,7 +3,7 @@
 
 **Course:** BIO724D_Spring2026
 
-## Background
+## Background information
 
 
 
