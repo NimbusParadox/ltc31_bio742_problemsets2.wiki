@@ -105,10 +105,10 @@ Scripts, metadata templates, and example outputs will be version‑controlled an
 Planned visualizations include the following examples:
 
 * PCA plots for quality control and sample clustering
-<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/534e944d-c3af-4230-81a9-2522cc4eb2d4" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/534e944d-c3af-4230-81a9-2522cc4eb2d4" />
 
 * Heatmaps of differentially expressed and highly variable genes
-<img width="2000" height="1833" alt="image" src="https://github.com/user-attachments/assets/8fe4ce21-fa3b-4bf2-86b6-01cfb2145ee8" />
+<img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/8fe4ce21-fa3b-4bf2-86b6-01cfb2145ee8" />
 
 * Volcano plots summarizing effect sizes and adjusted p‑values
 <img width="1330" height="1338" alt="image" src="https://github.com/user-attachments/assets/3ad99956-4417-4018-b321-2da7ec76de9c" />
