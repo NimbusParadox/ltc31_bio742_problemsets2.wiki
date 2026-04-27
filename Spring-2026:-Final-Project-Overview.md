@@ -102,7 +102,7 @@ Scripts, metadata templates, and example outputs will be version‑controlled an
 * Deciding whether interaction models are sufficiently supported to warrant downstream functional analyses
 
 ## Visualizations
-Planned visualizations include the following examples:
+Planned visualizations include the following examples (all generated on R):
 
 * PCA plots for quality control and sample clustering
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/534e944d-c3af-4230-81a9-2522cc4eb2d4" />
@@ -114,7 +114,14 @@ Planned visualizations include the following examples:
 <img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/3ad99956-4417-4018-b321-2da7ec76de9c" />
 
 
-All figures will be generated using R.
+## Statistical and computational analysis
+
+Interpreting the results of this workflow will require careful evaluation of both data quality and model assumptions. Several gut checks will be used to determine whether results are biologically meaningful or driven by technical artifacts.
+At the data level, principal component analysis will serve as an initial quality control step. Meaningful results are expected to show clustering by biological variables such as developmental timepoint and sex, rather than by sequencing depth or batch‑like effects. Samples that cluster primarily by library size or show extreme separation from all others will be examined for technical issues, including residual ribosomal RNA contamination or metadata mismatches.
+
+At the modeling level, differential expression analyses will be conducted using DESeq2, which assumes a negative binomial distribution of counts. Results will be considered credible when genes with high statistical significance also show effect sizes consistent with known biological processes, such as developmental regulation or sex‑biased expression in wing tissue. Conversely, large numbers of statistically significant genes with very small effect sizes or patterns inconsistent across timepoints will be treated with caution.
+
+Interaction models will be interpreted conservatively. Significant Sex by Timepoint terms will be examined to ensure that they reflect coherent developmental trajectories rather than noise driven by low counts or outlier samples. Normalization diagnostics and dispersion estimates will be used to assess whether model assumptions are reasonably met.
 
 ## Final Considerations
 
