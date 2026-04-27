@@ -111,7 +111,7 @@ Planned visualizations include the following examples:
 <img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/8fe4ce21-fa3b-4bf2-86b6-01cfb2145ee8" />
 
 * Volcano plots summarizing effect sizes and adjusted p‑values
-<img width="1330" height="1338" alt="image" src="https://github.com/user-attachments/assets/3ad99956-4417-4018-b321-2da7ec76de9c" />
+<img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/3ad99956-4417-4018-b321-2da7ec76de9c" />
 
 
 All figures will be generated using R.
